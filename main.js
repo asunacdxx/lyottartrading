@@ -44,6 +44,10 @@
         "hubs.js": "CNC tooling, industrial lines",
         "hubs.gd": "Automation, electronics, equipment",
         "hubs.sd": "Heavy machinery, metal fabrication",
+        "metrics.machines": "Machines sourced",
+        "metrics.products": "Products sourced",
+        "metrics.shipments": "Shipments delivered",
+        "metrics.factories": "Factories visited",
         "services.title": "Machinery hubs first. Any product across China.",
         "services.intro":
           "From industrial machines to everyday commercial goods, our team in Hangzhou connects you directly with verified factories.",
@@ -247,6 +251,10 @@
         "hubs.js": "Outillage CNC, lignes industrielles",
         "hubs.gd": "Automatisation, électronique, équipements",
         "hubs.sd": "Machines lourdes, métallurgie",
+        "metrics.machines": "Machines sourcées",
+        "metrics.products": "Produits sourcés",
+        "metrics.shipments": "Expéditions livrées",
+        "metrics.factories": "Usines visitées",
         "services.title": "Spécialistes des machines. Tous produits en Chine.",
         "services.intro":
           "Des équipements industriels aux produits commerciaux courants, notre équipe à Hangzhou vous connecte directement à des usines vérifiées.",
@@ -453,6 +461,10 @@
         "hubs.js": "معدات CNC الدقيقة وخطوط الإنتاج",
         "hubs.gd": "الأتمتة، الإلكترونيات، والمعدات الصناعية",
         "hubs.sd": "المعدات الثقيلة وتشكيل المعادن",
+        "metrics.machines": "آلة تم توريدها",
+        "metrics.products": "منتج تم توريده",
+        "metrics.shipments": "شحنة تم تسليمها",
+        "metrics.factories": "مصنع تمت زيارته",
         "services.title": "متخصصون في مراكز الآلات. ونورّد أي منتج من الصين.",
         "services.intro":
           "من المعدات الصناعية إلى المنتجات التجارية اليومية، يربطك فريقنا في Hangzhou مباشرة بمصانع حقيقية وموثّقة.",
@@ -663,6 +675,16 @@
       if (wordmark) wordmark.hidden = true;
       lockup.appendChild(logoImg);
     }
+  }
+
+  // 1b. Apply verified track record numbers from config.js if defined
+  if (cfg.metrics && typeof cfg.metrics === "object") {
+    document.querySelectorAll("[data-metric]").forEach((el) => {
+      const key = el.getAttribute("data-metric");
+      if (key && cfg.metrics[key] !== undefined && cfg.metrics[key] !== null) {
+        el.textContent = String(cfg.metrics[key]);
+      }
+    });
   }
 
   // 2. Helpers for WhatsApp & Email links

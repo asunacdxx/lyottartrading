@@ -805,6 +805,53 @@ p {
 }
 
 /* ==========================================================================
+   Track Record Ledger
+   ========================================================================== */
+.track-record {
+  background-color: var(--bg-band);
+  border-bottom: 1px solid var(--border);
+  padding-block: clamp(2.1rem, 3.8vw, 3rem);
+}
+
+.metrics-strip {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metric-cell {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 0.42rem;
+  padding-inline: clamp(1.25rem, 2.6vw, 2.25rem);
+  border-inline-start: 1px solid var(--border);
+}
+
+.metric-cell:first-child {
+  padding-inline-start: 0;
+  border-inline-start: none;
+}
+
+.metric-value {
+  margin: 0;
+  font-family: "Manrope", -apple-system, sans-serif;
+  font-size: clamp(2.1rem, 3.5vw, 3rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
    Section 2: What We Source
    ========================================================================== */
 .services {
@@ -1599,6 +1646,25 @@ p {
 
   .hubs-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1.65rem;
+  }
+
+  .metric-cell {
+    padding-inline: 1.25rem;
+  }
+
+  .metric-cell:nth-child(odd) {
+    padding-inline-start: 0;
+    border-inline-start: none;
+  }
+
+  .metric-cell:nth-child(n + 3) {
+    padding-top: 1.45rem;
+    border-top: 1px solid var(--border);
   }
 
   .compare-board-top,

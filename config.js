@@ -18,5 +18,13 @@ window.LYOTTA_CONFIG = {
   formEndpoint: "https://formsubmit.co/ajax/ziad@lyottatrading.com",
 
   // Brand logo image rendered in the header
-  logoImageSrc: "./assets/logo.png"
+  logoImageSrc: "./assets/logo.png",
+
+  // Verified sourcing track record shown below the hero
+  metrics: {
+    machines: 23,
+    products: 81,
+    shipments: 60,
+    factories: 25
+  }
 };
