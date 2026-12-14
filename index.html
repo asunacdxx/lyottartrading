@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0B0E13" />
-  <title>Lyotta Sourcing | Direct China Machinery &amp; Product Sourcing</title>
+  <title>Lyotta | Direct China Machinery &amp; Product Sourcing</title>
   <meta
     name="description"
     content="On-site China sourcing team in Hangzhou. Specializing in machinery manufacturing hubs and sourcing general commercial products direct from verified factories."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lyottatrading.com/" />
-  <meta property="og:title" content="Lyotta Sourcing | Direct China Machinery &amp; Product Sourcing" />
+  <meta property="og:title" content="Lyotta | Direct China Machinery &amp; Product Sourcing" />
   <meta
     property="og:description"
     content="On-site China sourcing team in Hangzhou. Direct verified factories for industrial machinery and commercial products, with zero hidden markups."
   />
-  <meta property="og:image" content="https://lyottatrading.com/assets/pexels-34718922.jpg" />
+  <meta property="og:image" content="https://lyottatrading.com/assets/hero-factory-hall.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,8 +24,8 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="icon" href="./assets/favicon.svg?v=15" type="image/svg+xml" />
-  <link rel="stylesheet" href="./styles.css?v=15" />
+  <link rel="icon" href="./assets/favicon.svg?v=22" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css?v=22" />
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
@@ -94,7 +94,7 @@
     <section id="top" class="hero">
       <div class="hero-media" aria-hidden="true">
         <img
-          src="./assets/pexels-34718922.jpg"
+          src="./assets/hero-factory-hall.jpg"
           alt=""
           width="1600"
           height="1067"
@@ -142,27 +142,357 @@
       </div>
     </section>
 
-    <!-- TRACK RECORD LEDGER -->
-    <section class="track-record" aria-label="Sourcing track record">
+    <!-- INTERACTIVE TRACK RECORD -->
+    <section id="track-record" class="track-record" aria-labelledby="track-record-heading">
       <div class="container">
-        <dl class="metrics-strip">
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metrics.machines">Machines sourced</dt>
-            <dd class="metric-value" data-metric="machines">23</dd>
+        <div class="track-header">
+          <h2 id="track-record-heading" data-i18n="metrics.heading">Verified work on the ground.</h2>
+          <p class="track-hint" data-i18n="metrics.hint">
+            Click any figure to inspect brands, product categories, destinations, and real site photos.
+          </p>
+        </div>
+
+        <div class="track-board">
+          <div class="metrics-bar" role="group" aria-label="Sourcing track record figures">
+            <button
+              type="button"
+              class="metric-trigger is-open"
+              id="metric-btn-machines"
+              data-metric-tab="machines"
+              aria-expanded="true"
+              aria-controls="metric-panel-machines"
+            >
+              <span class="metric-top">
+                <span class="metric-value" data-metric="machines">23</span>
+                <svg class="metric-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 6 8 10.5 12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="metric-label" data-i18n="metrics.machines">Machines sourced</span>
+              <span class="metric-preview" data-i18n="metrics.machinesPreview">
+                Production lines, CNC, SANY, XCMG, Haitian, Bodor
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="metric-trigger"
+              id="metric-btn-products"
+              data-metric-tab="products"
+              aria-expanded="false"
+              aria-controls="metric-panel-products"
+            >
+              <span class="metric-top">
+                <span class="metric-value" data-metric="products">81</span>
+                <svg class="metric-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 6 8 10.5 12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="metric-label" data-i18n="metrics.products">Products sourced</span>
+              <span class="metric-preview" data-i18n="metrics.productsPreview">
+                Goodies, perfume bottles, injection molding, packaging
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="metric-trigger"
+              id="metric-btn-shipments"
+              data-metric-tab="shipments"
+              aria-expanded="false"
+              aria-controls="metric-panel-shipments"
+            >
+              <span class="metric-top">
+                <span class="metric-value" data-metric="shipments">60</span>
+                <svg class="metric-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 6 8 10.5 12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="metric-label" data-i18n="metrics.shipments">Shipments delivered</span>
+              <span class="metric-preview" data-i18n="metrics.shipmentsPreview">
+                Africa, Asia, Europe &amp; the Americas
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="metric-trigger"
+              id="metric-btn-factories"
+              data-metric-tab="factories"
+              aria-expanded="false"
+              aria-controls="metric-panel-factories"
+            >
+              <span class="metric-top">
+                <span class="metric-value" data-metric="factories">25</span>
+                <svg class="metric-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 6 8 10.5 12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="metric-label" data-i18n="metrics.factories">Factories visited</span>
+              <span class="metric-preview" data-i18n="metrics.factoriesPreview">
+                Shenhao, Geely, ROBAM, molding plants &amp; more
+              </span>
+            </button>
           </div>
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metrics.products">Products sourced</dt>
-            <dd class="metric-value" data-metric="products">81</dd>
+
+          <div class="metric-drawer" id="metric-drawer">
+            <!-- PANEL 1: MACHINES -->
+            <div class="metric-panel" id="metric-panel-machines" data-metric-panel="machines">
+              <div class="metric-panel-head">
+                <h3 data-i18n="metrics.machinesTitle">Machines, production lines &amp; industrial brands</h3>
+                <p data-i18n="metrics.machinesSub">
+                  Direct sourcing from specialized Chinese OEMs across heavy machinery, plastics, packaging, CNC, laser, and electrical systems.
+                </p>
+              </div>
+
+              <div class="brand-groups">
+                <div class="brand-group">
+                  <span class="brand-group-title" data-i18n="metrics.brandsHeavy">Heavy &amp; material handling</span>
+                  <div class="brand-grid">
+                    <div class="brand-chip" title="SANY">
+                      <img src="./assets/brands/brand-sany.svg" alt="SANY" loading="lazy" />
+                    </div>
+                    <div class="brand-chip" title="XCMG">
+                      <img src="./assets/brands/brand-xcmg.svg" alt="XCMG" loading="lazy" />
+                    </div>
+                    <div class="brand-chip" title="Zoomlion">
+                      <img src="./assets/brands/brand-zoomlion.png" alt="Zoomlion" loading="lazy" />
+                    </div>
+                    <div class="brand-chip brand-chip-labeled" title="SDLG">
+                      <img src="./assets/brands/brand-sdlg.png" alt="" aria-hidden="true" loading="lazy" />
+                      <span translate="no">SDLG</span>
+                    </div>
+                    <div class="brand-chip" title="Hangcha">
+                      <img src="./assets/brands/brand-hangcha.svg" alt="Hangcha" loading="lazy" />
+                    </div>
+                    <div class="brand-chip" title="HELI">
+                      <img src="./assets/brands/brand-heli.png" alt="HELI" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="brand-group">
+                  <span class="brand-group-title" data-i18n="metrics.brandsLines">Production lines, molding &amp; packaging</span>
+                  <div class="brand-grid">
+                    <div class="brand-chip" title="Haitian">
+                      <img src="./assets/brands/brand-haitian.png" alt="Haitian" loading="lazy" />
+                    </div>
+                    <div class="brand-chip" title="Jwell">
+                      <img src="./assets/brands/brand-jwell.png" alt="Jwell" loading="lazy" />
+                    </div>
+                    <div class="brand-chip" title="Newamstar">
+                      <img src="./assets/brands/brand-newamstar.png" alt="Newamstar" loading="lazy" />
+                    </div>
+                    <div class="brand-chip brand-chip-text" translate="no">TECH-LONG</div>
+                  </div>
+                </div>
+
+                <div class="brand-group">
+                  <span class="brand-group-title" data-i18n="metrics.brandsCnc">CNC, laser, power &amp; automation</span>
+                  <div class="brand-grid">
+                    <div class="brand-chip brand-chip-text" translate="no">BODOR</div>
+                    <div class="brand-chip brand-chip-text" translate="no">HGTECH</div>
+                    <div class="brand-chip brand-chip-text" translate="no">HISION</div>
+                    <div class="brand-chip" title="Kaishan">
+                      <img src="./assets/brands/brand-kaishan.png" alt="Kaishan" loading="lazy" />
+                    </div>
+                    <div class="brand-chip brand-chip-text" translate="no">INOVANCE</div>
+                    <div class="brand-chip" title="CHINT">
+                      <img src="./assets/brands/brand-chint.png" alt="CHINT" loading="lazy" />
+                    </div>
+                    <div class="brand-chip brand-chip-text" translate="no">CNP</div>
+                    <div class="brand-chip" title="LEO Group">
+                      <img src="./assets/brands/brand-leo.png" alt="LEO Group" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="drawer-gallery drawer-gallery-4">
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/machine-mishi-cnc-router.jpg" alt="CNC router machine inspected on factory floor" data-i18n-alt="metrics.mPhoto1Alt" width="768" height="844" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.mPhoto1">CNC routers &amp; machining centers</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-haitian-ma380-line.jpg" alt="Haitian MA380 automated injection molding production line" data-i18n-alt="metrics.mPhoto2Alt" width="1080" height="1920" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.mPhoto2">Haitian automated injection molding lines</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-pipe-production-hall.jpg" alt="Industrial extrusion and automated production lines inside a Chinese manufacturing plant" data-i18n-alt="metrics.mPhoto4Alt" width="1024" height="682" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.mPhoto4">Automated extrusion &amp; production lines</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/shipment-zoomlion-concrete-pump.jpg" alt="Zoomlion concrete pump truck loaded by crane" data-i18n-alt="metrics.mPhoto3Alt" width="1024" height="576" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.mPhoto3">Zoomlion heavy construction equipment</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- PANEL 2: PRODUCTS -->
+            <div class="metric-panel" id="metric-panel-products" data-metric-panel="products" hidden>
+              <div class="metric-panel-head">
+                <h3 data-i18n="metrics.productsTitle">Commercial &amp; custom product categories sourced</h3>
+                <p data-i18n="metrics.productsSub">
+                  From branded goods and custom packaging to building materials, spare parts, and consumer products.
+                </p>
+              </div>
+
+              <div class="products-drawer-layout">
+                <ul class="product-list">
+                  <li data-i18n="metrics.prod1">Corporate goodies &amp; promotional items</li>
+                  <li data-i18n="metrics.prod2">Perfume bottles &amp; cosmetic packaging</li>
+                  <li data-i18n="metrics.prod3">Custom injection-molded parts &amp; PVC/PPR fittings</li>
+                  <li data-i18n="metrics.prod4">Custom retail packaging (boxes, pouches, glass &amp; plastic containers)</li>
+                  <li data-i18n="metrics.prod5">Building &amp; plumbing materials (pipes, valves, sanitaryware, hardware)</li>
+                  <li data-i18n="metrics.prod6">Auto parts &amp; accessories</li>
+                  <li data-i18n="metrics.prod7">Industrial spare parts, tools &amp; fasteners</li>
+                  <li data-i18n="metrics.prod8">Electrical components, LED lighting &amp; solar gear</li>
+                  <li data-i18n="metrics.prod9">Home, kitchen &amp; hotel supplies (fixtures, furniture, appliances)</li>
+                  <li data-i18n="metrics.prod10">Consumer electronics &amp; accessories</li>
+                </ul>
+
+                <div class="drawer-gallery drawer-gallery-2">
+                  <figure class="drawer-photo-card">
+                    <div class="drawer-photo">
+                      <img src="./assets/visit-pvc-fittings-showroom.jpg" alt="Injection-molded PVC and PPR pipe fittings showroom in China" data-i18n-alt="metrics.pPhoto1Alt" width="1024" height="682" loading="lazy" />
+                    </div>
+                    <figcaption data-i18n="metrics.pPhoto1">Injection-molded fittings &amp; building hardware</figcaption>
+                  </figure>
+                  <figure class="drawer-photo-card">
+                    <div class="drawer-photo">
+                      <img src="./assets/visit-robam-appliances-showroom.jpg" alt="Modern built-in kitchen appliances showroom in Hangzhou" data-i18n-alt="metrics.pPhoto2Alt" width="576" height="1024" loading="lazy" />
+                    </div>
+                    <figcaption data-i18n="metrics.pPhoto2">Kitchen &amp; home appliances showroom</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 3: SHIPMENTS -->
+            <div class="metric-panel" id="metric-panel-shipments" data-metric-panel="shipments" hidden>
+              <div class="metric-panel-head">
+                <h3 data-i18n="metrics.shipmentsTitle">Export shipments delivered across four continents</h3>
+                <p data-i18n="metrics.shipmentsSub">
+                  Full containers, consolidated cargo, export crating, and heavy-machinery flat-rack lashing supervised on site.
+                </p>
+              </div>
+
+              <div class="region-grid">
+                <div class="region-item">
+                  <span class="region-name" data-i18n="metrics.regAfrica">Africa</span>
+                  <span class="region-desc" data-i18n="metrics.regAfricaDesc">Heavy equipment, building materials &amp; full container loads</span>
+                </div>
+                <div class="region-item">
+                  <span class="region-name" data-i18n="metrics.regAsia">Asia</span>
+                  <span class="region-desc" data-i18n="metrics.regAsiaDesc">Production lines, industrial equipment &amp; factory components</span>
+                </div>
+                <div class="region-item">
+                  <span class="region-name" data-i18n="metrics.regEurope">Europe</span>
+                  <span class="region-desc" data-i18n="metrics.regEuropeDesc">Custom packaging, CNC machinery &amp; commercial retail goods</span>
+                </div>
+                <div class="region-item">
+                  <span class="region-name" data-i18n="metrics.regAmericas">Americas</span>
+                  <span class="region-desc" data-i18n="metrics.regAmericasDesc">Consolidated commercial cargo &amp; specialized equipment</span>
+                </div>
+              </div>
+
+              <div class="drawer-gallery drawer-gallery-4">
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/shipment-cat-excavator-flatrack.jpg" alt="Heavy excavator lashed on COSCO flat-rack container for export" data-i18n-alt="metrics.sPhoto1Alt" width="1024" height="576" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.sPhoto1">Excavator secured on flat-rack</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/shipment-howo-dump-truck-flatrack.jpg" alt="Red dump truck secured on SITC flat-rack container" data-i18n-alt="metrics.sPhoto2Alt" width="1024" height="576" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.sPhoto2">Heavy dump truck export lashing</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/shipment-mini-excavators-container.jpg" alt="Two mini excavators strapped inside an export shipping container" data-i18n-alt="metrics.sPhoto3Alt" width="576" height="890" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.sPhoto3">Mini excavators strapped in container</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/shipment-export-container-loading.jpg" alt="Export shipping container being loaded with strapped commercial cartons in China" data-i18n-alt="metrics.sPhoto5Alt" width="768" height="860" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.sPhoto5">Commercial cargo container loading</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- PANEL 4: FACTORIES -->
+            <div class="metric-panel" id="metric-panel-factories" data-metric-panel="factories" hidden>
+              <div class="metric-panel-head">
+                <h3 data-i18n="metrics.factoriesTitle">Factories &amp; industrial campuses visited in person</h3>
+                <p data-i18n="metrics.factoriesSub">
+                  From flagship Hangzhou manufacturing groups to specialized injection molding and extrusion workshops across China.
+                </p>
+              </div>
+
+              <div class="factory-highlights">
+                <div class="factory-badge">
+                  <div class="factory-logo">
+                    <img src="./assets/brands/brand-shenhao.svg" alt="Shenhao" loading="lazy" />
+                  </div>
+                  <span data-i18n="metrics.facShenhao">Shenhao Factory: robotics &amp; smart inspection, Hangzhou</span>
+                </div>
+                <div class="factory-badge">
+                  <div class="factory-logo">
+                    <img src="./assets/brands/brand-geely.svg" alt="Geely" loading="lazy" />
+                  </div>
+                  <span data-i18n="metrics.facGeely">Geely Factory: automotive assembly &amp; vehicle inspection</span>
+                </div>
+                <div class="factory-badge">
+                  <span class="factory-wordmark" translate="no">ROBAM</span>
+                  <span data-i18n="metrics.facRobam">ROBAM Factory: smart appliances &amp; automated warehousing, Hangzhou</span>
+                </div>
+                <div class="factory-badge">
+                  <span class="factory-wordmark" data-i18n="metrics.facMoldTag">Molding &amp; More</span>
+                  <span data-i18n="metrics.facMold">Injection molding plants, pipe extrusion workshops &amp; regional hubs</span>
+                </div>
+              </div>
+
+              <div class="drawer-gallery drawer-gallery-4">
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-shenhao-robotics-hangzhou.jpg" alt="Shenhao robotics and inspection showroom in Hangzhou" data-i18n-alt="metrics.fPhoto1Alt" width="769" height="1024" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.fPhoto1">Shenhao robotics showroom, Hangzhou</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-geely-assembly-line.jpg" alt="Inside Geely automotive assembly plant floor" data-i18n-alt="metrics.fPhoto2Alt" width="828" height="1024" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.fPhoto2">Geely assembly line visit</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-haitian-ma3600-inspection.jpg" alt="Client inspecting molded fittings on a Haitian MA3600 machine" data-i18n-alt="metrics.fPhoto3Alt" width="1024" height="682" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.fPhoto3">Client inspection on Haitian MA3600 line</figcaption>
+                </figure>
+                <figure class="drawer-photo-card">
+                  <div class="drawer-photo">
+                    <img src="./assets/visit-factory-campus-shuttle.jpg" alt="International buyers touring a Chinese factory campus by shuttle" data-i18n-alt="metrics.fPhoto4Alt" width="1024" height="682" loading="lazy" />
+                  </div>
+                  <figcaption data-i18n="metrics.fPhoto4">Guided client factory campus tour</figcaption>
+                </figure>
+              </div>
+            </div>
           </div>
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metrics.shipments">Shipments delivered</dt>
-            <dd class="metric-value" data-metric="shipments">60</dd>
-          </div>
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metrics.factories">Factories visited</dt>
-            <dd class="metric-value" data-metric="factories">25</dd>
-          </div>
-        </dl>
+        </div>
       </div>
     </section>
 
@@ -180,7 +510,7 @@
           <article class="service-row">
             <div class="service-photo">
               <img
-                src="./assets/pexels-8956445.jpg"
+                src="./assets/machinery-cnc-spindle.jpg"
                 alt="CNC milling spindle cutting industrial metal parts"
                 data-i18n-alt="services.row1.alt"
                 width="1600"
@@ -199,7 +529,7 @@
           <article class="service-row service-row-reverse">
             <div class="service-photo">
               <img
-                src="./assets/pexels-9242171.jpg"
+                src="./assets/inspection-cnc-testing.jpg"
                 alt="Engineer testing a CNC machine spindle with handheld controller"
                 data-i18n-alt="services.row2.alt"
                 width="1600"
@@ -218,8 +548,8 @@
           <article class="service-row">
             <div class="service-photo service-photo-warehouse">
               <img
-                src="./assets/visit-automated-warehouse.jpg"
-                alt="High-bay automated industrial warehouse in Hangzhou visited by Lyotta Sourcing"
+                src="./assets/visit-robam-automated-warehouse.jpg"
+                alt="High-bay automated industrial warehouse in Hangzhou visited by Lyotta"
                 data-i18n-alt="services.row3.alt"
                 width="1152"
                 height="1536"
@@ -259,12 +589,12 @@
         <div class="compare-board">
           <div class="compare-board-top">
             <div class="compare-col-heading compare-col-lyotta">
-              <h3 translate="no">Lyotta Sourcing</h3>
+              <h3 translate="no">Lyotta</h3>
               <p data-i18n="why.lyottaSub">Our on-site team in Hangzhou, China</p>
             </div>
 
             <div class="compare-col-heading compare-col-alt">
-              <div class="compare-tabs" role="tablist" aria-label="Compare Lyotta Sourcing against alternatives">
+              <div class="compare-tabs" role="tablist" aria-label="Compare Lyotta against alternatives">
                 <button
                   type="button"
                   role="tab"
@@ -420,7 +750,7 @@
           <li class="workflow-step">
             <div class="workflow-photo">
               <img
-                src="./assets/step-brief.jpg"
+                src="./assets/process-technical-brief.jpg"
                 alt="Reviewing technical drawings and project specifications"
                 data-i18n-alt="process.s1.alt"
                 width="1200"
@@ -436,7 +766,7 @@
           <li class="workflow-step">
             <div class="workflow-photo workflow-photo-top">
               <img
-                src="./assets/step-vetting.jpg"
+                src="./assets/process-factory-vetting.jpg"
                 alt="On-site factory verification beside industrial machinery"
                 data-i18n-alt="process.s2.alt"
                 width="1200"
@@ -452,7 +782,7 @@
           <li class="workflow-step">
             <div class="workflow-photo">
               <img
-                src="./assets/step-testing.jpg"
+                src="./assets/process-tolerance-testing.jpg"
                 alt="Precision Vernier caliper checking metal tolerances"
                 data-i18n-alt="process.s3.alt"
                 width="1200"
@@ -468,7 +798,7 @@
           <li class="workflow-step">
             <div class="workflow-photo">
               <img
-                src="./assets/step-shipping.jpg"
+                src="./assets/process-port-shipping.jpg"
                 alt="Stacked export shipping containers at a busy commercial port"
                 data-i18n-alt="process.s4.alt"
                 width="1200"
@@ -653,7 +983,7 @@
     </div>
   </footer>
 
-  <script src="./config.js?v=15"></script>
-  <script src="./main.js?v=15" defer></script>
+  <script src="./config.js?v=22"></script>
+  <script src="./main.js?v=22" defer></script>
 </body>
 </html>
